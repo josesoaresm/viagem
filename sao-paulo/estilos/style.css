@@ -78,7 +78,7 @@ header{
 nav{
     position:fixed;
     top:20px;
-    right:20px;
+    left:20px;
     z-index:999;
     display:flex;
     gap:5px;
@@ -91,7 +91,7 @@ nav{
 
 nav a img{
     width:40px;
-    left:40px;
+    height:40px;
     border-radius:50%;
     object-fit:cover;
     transition:.3s;
@@ -158,7 +158,22 @@ p {
     margin-top: -21px;
 }
 
-/*====================sÃO FRANCISCO XAVIER====================================*/
+/*====================OLIMPIA====================================*/
+.olimpia {
+    display: flex;
+    flex-wrap: wrap;         /* permite quebrar linha */
+    gap: 10px;               /* espaço entre os itens */
+    justify-content: center; /* centraliza os itens */
+    padding: 0px;
+}
+.olimpia img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;      /* opcional */
+    box-shadow: 2px 2px rgba(5, 25, 207, 0.527);
+}
+
+/*====================SÃO FRANCISCO XAVIER====================================*/
 .sf-xavier {
     display: flex;
     flex-wrap: wrap;         /* permite quebrar linha */
